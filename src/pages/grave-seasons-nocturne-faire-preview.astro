@@ -1,0 +1,62 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SourcePanel from '../components/SourcePanel.astro';
+import { ASSETS } from '../data/assets';
+import { SOURCES, type SourceRef } from '../data/sources';
+
+const title = 'Grave Seasons Nocturne Faire Preview: Plan Your First Visit';
+const description = 'What Perfect Garbage has revealed about the Nocturne Faire in Grave Seasons, and how to plan your first autumn festival visit once the game launches.';
+const developerPost: SourceRef = {
+  label: 'Perfect Garbage’s Cozy After Dark spotlight announcement',
+  url: 'https://bsky.app/profile/perfectgarbage.bsky.social/post/3mxp7bek6vk2o',
+  publisher: 'Perfect Garbage',
+  status: 'official',
+  lastChecked: '2026-11-28',
+  note: 'October 12 studio post names the seasonal Nocturne Faire and describes the spotlight’s fall foraging and farm upgrades.',
+};
+const image = ASSETS.townNight;
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Guide', url: '/guide/' },
+  { name: 'Nocturne Faire Preview', url: '/grave-seasons-nocturne-faire-preview/' },
+];
+---
+
+<Layout title={title} description={description} image={image.src} breadcrumbs={breadcrumbs}>
+  <article class="mx-auto max-w-3xl">
+    <p class="section-kicker">Pre-release preview · November 28, 2026</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">{title}</h1>
+    <p class="mt-5 text-lg leading-relaxed text-fog">The Nocturne Faire is a seasonal event shown in Perfect Garbage’s autumn spotlight. When you reach it in Grave Seasons, start by checking when and where it opens, then choose the conversation or activity you most want to see. The developers have shown the event, while the retail calendar and event rules still need checking once the game launches.</p>
+    <figure class="mt-8">
+      <img class="w-full rounded-md" src={image.src} alt="Dara holds a lantern outside buildings and stairs in Ashenridge at night" width={image.width} height={image.height} loading="eager" />
+      <figcaption class="mt-2 text-sm text-fog">Ashenridge after dark, shown here as town context. Screenshot from the <a href={image.sourceUrl}>Blumhouse Games media gallery</a>.</figcaption>
+    </figure>
+
+    <div class="prose-page mt-8">
+      <h2>What the autumn spotlight confirms</h2>
+      <p>Perfect Garbage named the Nocturne Faire in its October 12 Cozy After Dark spotlight announcement. The studio put it alongside fall foraging and a look at farm upgrades. Those are separate things shown in the same preview. If you want to attend the Faire, look for the in-game event notice before spending time on a farm upgrade just because both appeared in the showcase. <a href="https://bsky.app/profile/perfectgarbage.bsky.social/post/3mxp7bek6vk2o">Perfect Garbage’s announcement</a> · <a href="https://www.youtube.com/watch?v=rSW7FEfI02o">Blumhouse Games spotlight</a></p>
+      <p>The November 4 developer devlog refers back to the Cozy After Dark showcase and gives new details about the mines. It does not set a date or a time for the Faire. Grave Seasons is scheduled for March 9, 2027 on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch. The event's in-game calendar entry, location, admission, participating residents and activities are details to check in your own build. <a href="https://steamcommunity.com/app/3255110/allnews/">Perfect Garbage’s official Steam news</a></p>
+
+      <h2>Read the calendar before planning around evening</h2>
+      <p>When the season changes to autumn, check the calendar or relevant notices for the event name, day and location. If the notice gives a start and end time, record both. If it names a place or prerequisite, follow that clue while you still have time to reach it. A title that sounds like nighttime gives you no dependable arrival time. The game’s 24-hour schedule lets town activity continue after dark, and the developer describes resident schedules that can extend beyond daylight. That wider system is the reason to check this event on its own terms. <a href="/day-and-night/">Day and night in Ashenridge</a></p>
+      <p>Visit the relevant town district once on an ordinary day if you need to find the route. Start from the farm, note a landmark at the entrance and identify the last point where you can easily change plans. If the notice is tied to a different entrance or gives you a special instruction, use that information instead of following a route inferred from a trailer cut. <a href="/map-of-ashenridge/">Ashenridge locations</a></p>
+
+      <h2>Build the visit around one thing you want to see</h2>
+      <p>If you want to meet a particular resident, write down their name before leaving the farm. Check the event area for their presence, and review any new conversation or request in context. A villager standing somewhere unusual during a festival may simply be following the event schedule. Keep an observed location and a statement they made as separate notes. That distinction matters in a mystery where you may need to revisit both the character and your interpretation later.</p>
+      <p>If you are visiting for an activity or a purchase, start by reading the in-game prompt and what it asks of you. Keep track of whether you actually took part, saw a prompt for later, or just noticed a decorative object. You can decide whether to spend money, stay for another conversation or return to your earlier plan from the information on screen. There is no confirmed list of required items or event-exclusive rewards in the spotlight announcement.</p>
+      <p>If your evening was already booked for an investigation, choose which objective has the tighter window. You can postpone an ordinary errand more easily than a meeting tied to an indicated time. Leave a margin for walking between the farm and the district, and set aside routine farm chores you can safely finish earlier. Use the <a href="/grave-seasons-prelaunch-one-year-planner/">one-year planner</a> to keep the town event in perspective with the rest of the case.</p>
+      <p>Keep the autumn forage route flexible on the day of the event. The developer says some seeds can be found while foraging and that the planting window and soil type appear in the seed information. If you find a seed on the way, check what it is before making a detour for more. A crop you can plant later and a scheduled activity may have very different deadlines. Save the item name or screenshot so you can decide what to plant when you are back at the farm. <a href="/farming-grid-seasons-guide/">Farming plots and seed seasons</a></p>
+
+      <h2>Keep first-campaign notes useful on a replay</h2>
+      <p>Perfect Garbage says the game takes place over one year and that a subsequent campaign can unravel a different mystery. The store description also ties changes in Ashenridge to the active killer, surviving residents and season. Those facts give you a reason to record your observation with its date and context. They do not establish that the Nocturne Faire itself moves, disappears or changes its rewards in a replay. <a href="https://steamcommunity.com/app/3255110/discussions/0/568163524345407894/">Developer FAQ</a></p>
+      <p>Keep an entry with the event notice you saw, your arrival time, the residents you personally met and what you did. If a later campaign differs, compare the notice and the set of residents first. Save plot details for a separate note if you want to share your route without revealing the case. A calendar entry and a route to the venue can help another player find the event without telling them whom to suspect.</p>
+      <p>A useful note could read: “Autumn, date from calendar. Arrival time from the clock. The first conversation I wanted was available when I entered. The activity prompt was visible, but I left before using it.” Replace each field with what your build shows. Distinguishing a prompt you saw from an interaction you completed gives you a shorter list of things to retest on a second visit.</p>
+
+      <h2>If you cannot find the Faire</h2>
+      <p>Check the current season and date before retracing the town route. Then check the original notice or any event prompt for a time window, venue or action. If you followed the directions and arrived late, note whether the game actually says you missed it. If you never saw a calendar entry, keep that separate from a visit where a listed event was inaccessible. A later release guide can answer what to do in both cases only after players observe them in the shipped game.</p>
+      <p>If you can enter but the resident or activity you wanted is unavailable, record what was open at the time. It is useful to know whether you found the Faire itself and only missed part of it. That gives you a specific question for the next visit and avoids treating a different conversation, time or campaign state as a missing festival.</p>
+    </div>
+
+    <SourcePanel sources={[developerPost, SOURCES.steamDevlog, SOURCES.steam]} />
+  </article>
+</Layout>
