@@ -1,0 +1,64 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SourcePanel from '../components/SourcePanel.astro';
+import { SOURCES, type SourceRef } from '../data/sources';
+
+const title = 'Grave Seasons Fishing Preview: Where to Look and What to Record';
+const description = 'Find the confirmed fishing rooms in the Grave Seasons mines, plan a first trip around time and energy, and see what remains unknown about coastal fishing.';
+const image = '/images/grave-seasons-ore-crowbar-crafting.webp';
+const devlogs: SourceRef = {
+  label: 'Perfect Garbage’s Mines and Ashenridge devlogs',
+  url: 'https://steamcommunity.com/app/3255110/allnews/',
+  publisher: 'Perfect Garbage / Blumhouse Games',
+  status: 'official',
+  lastChecked: '2026-11-30',
+  note: 'November 4 confirms revisitable fishing rooms between mine levels. June 5 names a coast, dock and beach. The September 30 announcement gives the March 9, 2027 release date.',
+};
+const steam = {
+  ...SOURCES.steam,
+  lastChecked: '2026-11-30',
+  note: 'The game description presents fishing and mining as ways to discover ingredients, and the media gallery shows the crafting screen credited above.',
+};
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Guide', url: '/guide/' },
+  { name: 'Fishing Preview', url: '/grave-seasons-fishing-preview/' },
+];
+---
+
+<Layout title={title} description={description} image={image} breadcrumbs={breadcrumbs} pageType="article">
+  <article class="mx-auto max-w-3xl">
+    <p class="section-kicker">Pre-release preview · November 30, 2026</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">{title}</h1>
+    <p class="mt-5 text-lg leading-relaxed text-fog">The confirmed place to fish in Grave Seasons is in designated rooms between mine levels. Perfect Garbage says you can revisit those rooms. Ashenridge also has a coast with a dock and beach, where fishing access still needs confirmation. On your first visit after launch, use the prompt at a known room to learn how fishing works and see what you bring back.</p>
+    <figure class="mt-8">
+      <img class="w-full rounded-md" src={image} alt="Grave Seasons crafting menu showing ore bars and the Repair Crowbar recipe" width="1280" height="720" loading="eager" decoding="async" />
+      <figcaption class="mt-2 text-sm text-fog">The Repair Crowbar recipe illustrates the crafting interface for ingredients found while exploring Ashenridge. <a href={steam.url}>Official Steam store screenshot</a>.</figcaption>
+    </figure>
+
+    <div class="prose-page mt-8">
+      <h2>Start with the rooms between mine levels</h2>
+      <p>Perfect Garbage’s November 4 Mines devlog describes authored rooms between generated levels, places where you can stop and fish and which you can revisit. When you reach one, identify it by its setting and the path you used to get there. Check the interaction prompt before crossing into the next level. If you entered the mine to try fishing, this is your first opportunity to decide whether to keep exploring or spend the visit there. <a href={devlogs.url}>Perfect Garbage’s Mines devlog</a></p>
+      <p>The rest of the mine uses generated layouts, so learn the route to the room from your own visit. Note one branch or doorway that leads back and keep separate records for the room and any nearby generated floor. The preview confirms revisiting. It gives no rules for fast travel, save points or whether a room has fresh catches when you return. <a href="/procedural-mine-route-notebook/">Mine route notebook</a></p>
+      <p>Compare that with the coast. The June Ashenridge devlog names a quiet dock and a sunny beach, and the <a href="/map-of-ashenridge/">map of Ashenridge</a> puts them in context. If you are already walking along the coast for another errand after launch, check the tool and interaction prompts at the shoreline and dock. Keep a location you saw on the map separate from a location where you personally completed a cast. That matters when comparing two spots or sharing directions.</p>
+
+      <h2>Give the first trip enough time to get back</h2>
+      <p>The developer describes time and energy as the pressures underground. Before entering, choose one main objective: find a confirmed fishing room, bring home something for a listed recipe, or go deeper. Start with the route and time of your next farm or town obligation. Budget the return trip from the last route marker you can identify. If a meeting has a firm in-game time, use that time to decide how much of the underground trip you can spend trying a new action. <a href="/mines-roguelike-preview/">Mines preview</a> · <a href="/day-and-night/">Ashenridge day and night</a></p>
+      <p>For example, you might have an observed conversation window in town and an unexplored path beyond your first fishing room. At the room, check the in-game clock and remaining energy. If you have a comfortable margin for the walk back, try the displayed fishing action once or twice and then decide whether to leave. If the return would be tight, record the room and make fishing the goal of the next visit. The first trip has already given you a route to work with.</p>
+
+      <h2>Use the first cast to learn how your build handles it</h2>
+      <p>In the room, check for a prompt at the water and follow the labels shown to your current input device. Inspect the inventory and tool hints if the prompt mentions an item or an action you cannot use. The published devlog gives no starting rod unlock, required bait or minigame timing. If you have to leave for town anyway, save the prompt text and follow its instructions when you can spare time to return.</p>
+      <p>Once you can fish, record the room, displayed time, the prompt and what you actually completed. If you cast and get no catch, that is a different observation from finding water with no usable prompt. For a second comparison, return to the same room with the same tool and test another in-game time only if it serves your schedule. A difference between two attempts does not establish a fish calendar. It gives you a specific condition to check next time.</p>
+      <p>A short entry can say: “Mine fishing room. Arrived by the doorway marked in my route notes. Used the prompt shown at the water. The game returned the result listed in my inventory. Left in time for the conversation.” Replace the generic details with the labels from your game. If you post the note, the game version and platform will help other players reproduce it after an update.</p>
+      <p>If you get a prompt on the coast too, compare one short visit at each site. Note travel time from your next errand, whether both prompts ask for the same tool, and how much time or energy actually passes during the interaction. You can choose a spot for a later trip based on the conditions you observed. Wait for repeated results before spending a whole afternoon chasing an apparent pattern from one visit.</p>
+      <p>If the site worked earlier but gives you no action on a return visit, start at the same part of the room and confirm what is equipped. Then read any message the game displays. A changed prompt that names an item or prerequisite gives you something specific to resolve. If the prompt is identical and the result differs, note the in-game date and time along with any weather or season shown. Record the observation before you decide whether to return again.</p>
+
+      <h2>Check what the catch does before committing it</h2>
+      <p>The store describes fishing and mining as ways to discover new ingredients that can help with Ashenridge’s mysteries. Read the item description when you get your first result and look for its name in any recipe, request or investigation note you already have open. If there is a match, record the exact label and any quantity the game shows. A general mention of ingredients in the store does not turn each catch into an investigation item. <a href={steam.url}>Steam game description</a> · <a href="/farming-crafting-investigation/">Farming, crafting and investigation</a></p>
+      <p>If you only have one copy and have yet to check a request you intend to finish, keep it until you can read that requirement. If you return with several things, decide what to use based on what your build accepts and what you already need. A catch, an ingredient paid into a recipe and a clue collected through an interaction are separate observations. Write down the step at which the game actually advanced the task.</p>
+      <p>Grave Seasons is scheduled to launch on March 9, 2027 on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch. This preview uses the developer’s documented locations and leaves catch tables, seasons, equipment and coastal rules to be checked in the released game. <a href="/release-date/">Release date and platforms</a></p>
+    </div>
+
+    <SourcePanel sources={[devlogs, steam]} />
+  </article>
+</Layout>

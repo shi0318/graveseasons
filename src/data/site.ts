@@ -38,6 +38,7 @@ export const FOOTER_NAV = [
 ] as const;
 
 export const LATEST_GUIDES = [
+  { href: '/grave-seasons-fishing-preview/', title: 'Fishing Preview: Where to Look', description: 'Find the confirmed mine fishing rooms and plan your first cast, return trip, and ingredient check.', priority: 'New' },
   { href: '/grave-seasons-nocturne-faire-preview/', title: 'Nocturne Faire Preview', description: 'Plan your first visit to Ashenridge’s autumn event around the calendar, residents, and investigation.', priority: 'New' },
   { href: '/grave-seasons-farm-animals-preview/', title: 'Farm Animals Preview', description: 'Plan when to add livestock and how to check housing, daily care, and the time left for town.', priority: 'New' },
   { href: '/cozy-horror-combat-expectations/', title: 'Is Grave Seasons Cozy?', description: 'A comfort-focused preview separating farming, murder-mystery tension, mine exploration and unconfirmed content settings.', priority: 'New' },
