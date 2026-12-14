@@ -13,7 +13,7 @@ const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Release Date', url: '/release-date/' },
 ];
-const sources = [SOURCES.steamDevlog, SOURCES.steam, SOURCES.playstation, SOURCES.xbox, SOURCES.blumhouse];
+const sources = [SOURCES.steamDevlog, SOURCES.steam, SOURCES.playstation, SOURCES.xbox, SOURCES.blumhouse, SOURCES.physicalEdition, SOURCES.officialUpdatesIndex];
 
 const timeline = [
   {
@@ -55,6 +55,12 @@ const timeline = [
     url: 'https://store.steampowered.com/news/externalpost/steam_community_announcements/1848557880480999',
     change: 'A design devlog about the mines. It did not change the March 9, 2027 date.',
   },
+  {
+    date: 'December 4, 2026',
+    post: "Let's Get Physical!",
+    url: 'https://store.steampowered.com/news/app/3255110',
+    change: 'Steam announcement accompanying the physical-edition reveal and pre-orders. The March 9, 2027 digital date did not change; the boxed edition has its own later ship date.',
+  },
 ];
 
 const faqs = [
@@ -81,31 +87,38 @@ const faqs = [
   {
     question: 'Is Grave Seasons on Xbox Game Pass?',
     answer:
-      'Day 1 Xbox Game Pass availability was announced in the March 26, 2026 release-date post. The September 30, 2026 delay post does not mention Game Pass either way, and no Game Pass tier has been specified.',
+      'Day 1 Xbox Game Pass availability was announced in the March 26, 2026 release-date post. An official December 10, 2026 video end card again lists Xbox Game Pass, together with Xbox Play Anywhere and Xbox Cloud, and repeats March 9, 2027. No Game Pass tier has been specified, so check the subscription listing before budgeting.',
   },
   {
-    question: 'How much will Grave Seasons cost?',
+    question: 'How much will Grave Seasons cost, and can I pre-order?',
     answer:
-      'No price is shown. The Steam store page listed no price on November 9, 2026, and no editions or pre-orders have been announced in the official posts tracked here.',
+      'No digital price has been announced. On December 3, 2026 Blumhouse Games and Perfect Garbage revealed an iam8bit physical edition and opened pre-orders: the Retail Edition and iam8bit Exclusive Edition were listed at $34.99 with a May 14, 2027 ship date. That physical product is separate from the March 9, 2027 digital launch, whose store price still has not been published.',
   },
   {
     question: 'Is there a Grave Seasons demo?',
     answer:
-      'Not right now. The March 26, 2026 announcement promoted an in-person PAX East demo, but the planned June 15 Steam demo was cancelled on June 5, 2026 and the Steam store showed no demo on November 9, 2026. The demo status page has the full history.',
+      'Not right now. The March 26, 2026 announcement promoted an in-person PAX East demo, but the planned June 15 Steam demo was cancelled on June 5, 2026. The December 11, 2026 official update index still lists the public demo as cancelled with no new date announced. The demo status page has the full history.',
+  },
+  {
+    question: 'Does the physical edition include the digital game on March 9?',
+    answer:
+      'The December 3, 2026 announcement gives the boxed edition its own May 14, 2027 ship date and keeps the digital release on March 9, 2027. Read the current iam8bit product listing for exactly what a given SKU contains; a physical pre-order and a digital store purchase are separate decisions.',
   },
 ];
 ---
 
 <Layout title={title} description={description} breadcrumbs={breadcrumbs} image={ASSETS.townNight.src}>
   <article class="mx-auto max-w-4xl">
-    <p class="section-kicker">Release tracker - checked November 9, 2026</p>
+    <p class="section-kicker">Release tracker - checked December 13, 2026</p>
     <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">Grave Seasons Release Date: March 9, 2027</h1>
     <p class="mt-4 text-lg leading-relaxed text-fog">
       <strong class="text-bone">Grave Seasons is not out yet. It is scheduled for March 9, 2027</strong> on PC,
       Xbox Series X|S, PlayStation 5, and Nintendo Switch. Perfect Garbage set that date in a September 30, 2026
-      Steam announcement, and the Steam store page (App {SITE.appId}) still showed March 9, 2027 when we rechecked
-      it on November 9, 2026. This page keeps the full dated history in one place, so an older "August 14" or
-      "Fall 2026" headline is easy to place.
+      Steam announcement and repeated it on the December 10, 2026 official video end card. December brought the first
+      concrete purchase conditions: an iam8bit physical edition with pre-orders open, Xbox Game Pass, Play Anywhere
+      and Xbox Cloud named on that end card, and a new gameplay trailer. The public demo remains cancelled. This page
+      keeps the dated history and the separate physical and digital decisions in one place, so an older "August 14"
+      or "Fall 2026" headline is easy to place.
     </p>
 
     <figure class="mt-8 overflow-hidden rounded-md border border-white/10">
@@ -122,9 +135,10 @@ const faqs = [
             <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Release date</th><td class="px-4 py-3">March 9, 2027 (set September 30, 2026; shown on Steam November 9, 2026)</td></tr>
             <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Status</th><td class="px-4 py-3">Unreleased. Content complete; polish, bug fixing, and console ports continue.</td></tr>
             <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Platforms</th><td class="px-4 py-3">PC (Steam), Xbox Series X|S, PlayStation 5, Nintendo Switch</td></tr>
-            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Xbox Game Pass</th><td class="px-4 py-3">Day 1 Game Pass announced March 26, 2026; tier not specified</td></tr>
-            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Price</th><td class="px-4 py-3">Not announced. No price on the Steam page on November 9, 2026.</td></tr>
-            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Demo</th><td class="px-4 py-3">None available. The June 15, 2026 Steam demo was cancelled. See <a class="text-wheat underline" href="/demo-status/">demo status</a>.</td></tr>
+            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Xbox Game Pass</th><td class="px-4 py-3">Day 1 Game Pass announced March 26, 2026 and listed again on the December 10, 2026 official video end card, with Xbox Play Anywhere and Xbox Cloud; tier not specified</td></tr>
+            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Digital price</th><td class="px-4 py-3">Not announced. No price on the Steam page on November 9, 2026.</td></tr>
+            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Physical edition</th><td class="px-4 py-3">iam8bit Retail and Exclusive Editions revealed December 3, 2026; listed at $34.99, shipping May 14, 2027, with pre-orders open</td></tr>
+            <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Demo</th><td class="px-4 py-3">None available. The June 15, 2026 Steam demo was cancelled, and the December 11, 2026 update index confirms no new date. See <a class="text-wheat underline" href="/demo-status/">demo status</a>.</td></tr>
             <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Steam features</th><td class="px-4 py-3">Single-player, Steam Achievements, Family Sharing</td></tr>
             <tr class="border-t border-white/10"><th class="px-4 py-3 text-left text-bone">Developer / publisher</th><td class="px-4 py-3">{SITE.developer} / {SITE.publisher}</td></tr>
           </tbody>
@@ -136,8 +150,9 @@ const faqs = [
       <p class="section-kicker">Dated history</p>
       <h2 class="mt-2 text-2xl font-black text-bone">Every official release update, in order</h2>
       <p class="mt-3 leading-relaxed text-fog">
-        All six entries are first-party posts on the Grave Seasons Steam news hub. The date in the left column is
-        when the post went up, not a launch date.
+        These are first-party posts on the Grave Seasons Steam news hub. The date in the left column is
+        when the post went up, not a launch date. The December 4 physical-edition announcement is the newest
+        entry; later December announcements are covered in the purchase section below.
       </p>
       <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
         <table class="w-full min-w-[720px] border-collapse text-sm">
@@ -214,20 +229,51 @@ const faqs = [
         for that question.
       </p>
 
-      <h2>Xbox Game Pass</h2>
+      <h2>Xbox Game Pass, Play Anywhere and cloud</h2>
       <p>
         Day 1 Xbox Game Pass availability was announced on March 26, 2026, when the launch was still set for August
         14. The September 30, 2026 delay post does not restate Game Pass, and it does not say anything that changes
-        it. No post names the Game Pass tier, and none says whether PC Game Pass or cloud play is included. Treat
-        the March announcement as the most recent official word.
+        it. An official December 10, 2026 video ends on a card that reads Grave Seasons, coming March 9, 2027, and
+        lists Xbox Game Pass, Xbox Play Anywhere and Xbox Cloud alongside Xbox Series X|S and Xbox on PC. That is a
+        named end-card placement, not a tier breakdown: no official post specifies the Game Pass tier, entitlement
+        rules or regional cloud availability. Re-check the subscription listing before deciding whether to buy a
+        separate copy.
+      </p>
+
+      <h2>December 2026: what changed for buyers</h2>
+      <p>
+        Three dated announcements in December changed what a player can actually do before launch. None of them
+        moves the March 9, 2027 digital date, and the public demo remains cancelled with no new date announced.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
+        <table class="w-full min-w-[640px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr><th class="px-4 py-3">Date</th><th class="px-4 py-3">Announcement</th><th class="px-4 py-3">What it answers and what it does not</th></tr>
+          </thead>
+          <tbody class="text-fog">
+            <tr class="border-t border-white/10 align-top"><td class="whitespace-nowrap px-4 py-3 font-bold text-bone">December 3, 2026</td><td class="px-4 py-3">New gameplay trailer, iam8bit physical edition and merch pre-orders</td><td class="px-4 py-3">Answers what a physical pre-order is: Retail and iam8bit Exclusive Editions listed at $34.99, shipping May 14, 2027. The publisher also reported 750k Steam wishlists. Does not publish a digital price or change the March 9 digital launch.</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="whitespace-nowrap px-4 py-3 font-bold text-bone">December 4, 2026</td><td class="px-4 py-3">Steam "Let's Get Physical!" announcement</td><td class="px-4 py-3">Confirms the physical-edition reveal on the Steam news hub. A store news post is not a downloadable build or a demo.</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="whitespace-nowrap px-4 py-3 font-bold text-bone">December 10, 2026</td><td class="px-4 py-3">Official video end card</td><td class="px-4 py-3">Repeats March 9, 2027 and names Xbox Game Pass, Xbox Play Anywhere and Xbox Cloud. Does not give a Game Pass tier or entitlement rules.</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="whitespace-nowrap px-4 py-3 font-bold text-bone">December 11, 2026</td><td class="px-4 py-3">Official early Althea concept art</td><td class="px-4 py-3">A character reveal with romance status not yet confirmed. The public demo is still cancelled. Use the <a class="text-wheat underline" href="/characters/">characters page</a> and <a class="text-wheat underline" href="/romance-guide/">romance guide</a> for those questions rather than treating art as a mechanic.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        A trailer and concept art are media, not a rules document. The December 3 gameplay trailer shows both sides
+        of life in Ashenridge, but this page does not turn footage into an unlock condition, a crop value or a killer
+        answer. The <a href="/gameplay-preview/">gameplay preview</a> keeps that boundary explicit.
       </p>
 
       <h2>Price, editions, and pre-orders</h2>
       <p>
-        No price has been announced. The Steam store page showed no price on November 9, 2026, and none of the
-        official posts listed above mention a price, a special edition, or pre-order bonuses. There is currently no
-        way to pay for Grave Seasons in advance. A dollar figure on a third-party site is a guess, not a store
-        price.
+        No digital price has been announced. The Steam store page showed no price on November 9, 2026, and the
+        December announcements still do not give one. What changed on December 3, 2026 is that a boxed product now
+        exists: Blumhouse Games and Perfect Garbage revealed an iam8bit physical edition and merch line, with
+        Retail and iam8bit Exclusive Editions listed at $34.99 and a May 14, 2027 ship date, and pre-orders open.
+        The December 4 Steam "Let's Get Physical!" post is the store-side confirmation. A physical pre-order has a
+        different ship date from the March 9, 2027 digital launch, so compare the SKU contents and the region
+        before paying. A dollar figure on an unrelated third-party site is still a guess, not a digital store
+        price, and no pre-order bonus has been announced in the posts tracked here.
       </p>
 
       <h2>File size and system requirements</h2>
@@ -240,8 +286,9 @@ const faqs = [
 
       <h2>What to do before March 9, 2027</h2>
       <ol>
-        <li>Wishlist on Steam (App {SITE.appId}) or follow the PlayStation or Microsoft Store page so the store notifies you at launch.</li>
-        <li>Ignore "free download" or installer sites. There is no public build; the <a href="/demo-status/">demo status page</a> explains why.</li>
+        <li>Wishlist on Steam (App {SITE.appId}) or follow the PlayStation or Microsoft Store page so the store notifies you at launch. If you want the boxed edition, read the iam8bit listing for the SKU contents and the May 14, 2027 ship date; it is a separate purchase from the March 9 digital launch.</li>
+        <li>Check the Game Pass or cloud listing for your region and tier before deciding whether a separate Xbox copy is needed; the December 10 end card names those services but does not specify entitlement rules.</li>
+        <li>Ignore "free download" or installer sites. There is no public build and the demo is still cancelled; the <a href="/demo-status/">demo status page</a> explains why.</li>
         <li>Read up on confirmed systems: the <a href="/farming-grid-seasons-guide/">farming grid and seasons</a>, the <a href="/day-and-night/">24-hour day and night cycle</a>, and the <a href="/mines-roguelike-preview/">roguelike mines</a>.</li>
         <li>Plan your first year with the <a href="/grave-seasons-prelaunch-one-year-planner/">one-year planner</a>, which avoids invented crop values and killer answers.</li>
       </ol>

@@ -52,6 +52,22 @@ export const SOURCES = {
     lastChecked: LAST_CHECKED,
     note: 'Official screenshots and alt text, including Yuto, Hari, town at night, monster attack, and farm harvest images.',
   },
+  physicalEdition: {
+    label: 'Blumhouse Games: Grave Seasons physical edition and gameplay trailer',
+    url: 'https://www.capsulecomputers.com.au/2026/12/blumhouse-games-shares-new-gameplay-of-horror-meets-farming-sim-grave-seasons-alongside-debut-of-physical-edition-now-available-for-pre-order',
+    publisher: 'Blumhouse Games / Perfect Garbage (press release, December 3, 2026)',
+    status: 'official',
+    lastChecked: '2026-12-13',
+    note: 'December 3, 2026 gameplay trailer and iam8bit physical edition; 750k Steam wishlists; Retail Edition and iam8bit Exclusive Edition at $34.99 shipping May 14, 2027; digital launch stays March 9, 2027 on PC, PlayStation, Xbox and Nintendo Switch.',
+  },
+  officialUpdatesIndex: {
+    label: 'Grave Seasons news and updates index',
+    url: 'https://graveseasons.org/updates',
+    publisher: 'Perfect Garbage official posts (indexed)',
+    status: 'official-media',
+    lastChecked: '2026-12-13',
+    note: 'December 10, 2026 official video end card lists Xbox Game Pass, Xbox Play Anywhere and Xbox Cloud; December 11 early Althea concept art with romance status unconfirmed; public demo remains cancelled with no new date.',
+  },
   steamDevlog: {
     label: 'Official Steam devlogs (Perfect Garbage)',
     url: 'https://store.steampowered.com/news/app/3255110',
