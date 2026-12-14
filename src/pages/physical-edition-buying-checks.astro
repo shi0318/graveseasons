@@ -1,0 +1,178 @@
+---
+import FaqBlock from '../components/FaqBlock.astro';
+import SourcePanel from '../components/SourcePanel.astro';
+import Layout from '../layouts/Layout.astro';
+import { ASSETS } from '../data/assets';
+import { SOURCES } from '../data/sources';
+
+const title = 'Grave Seasons Physical Edition Buying Checks: March 9 vs May 14, 2027';
+const description = 'Decide between a Grave Seasons digital launch, an iam8bit boxed edition and Xbox Game Pass: two different 2027 dates, $34.99 listings, platform-exclusive boxes and retailer checks.';
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Guides', url: '/guide/' },
+  { name: 'Physical Edition Buying Checks', url: '/physical-edition-buying-checks/' },
+];
+const sources = [SOURCES.physicalEdition, SOURCES.officialUpdatesIndex, SOURCES.steamDevlog, SOURCES.steam, SOURCES.xbox];
+
+const faqs = [
+  {
+    question: 'Why is the physical ship date different from the release date?',
+    answer: 'The March 9, 2027 date was set for the digital launch in Perfect Garbage’s September 30, 2026 Steam post and repeated on the December 10, 2026 official video end card. The iam8bit boxed editions revealed in December 2026 were listed with a May 14, 2027 ship date. They are separate products with separate dates; a ship date is not a delay announcement.',
+  },
+  {
+    question: 'How much is the Grave Seasons physical edition?',
+    answer: 'The December 3, 2026 reveal coverage lists the Retail Edition and the iam8bit Exclusive Edition at $34.99, shipping May 14, 2027. That is a listing price for the products and date checked, not a published digital price and not a global price promise.',
+  },
+  {
+    question: 'Does a boxed pre-order get me the game on March 9, 2027?',
+    answer: 'No assumption of that kind is supported. The boxed editions carry their own May 14, 2027 ship date. Read the current retailer listing for exactly what a given SKU contains and when it ships; the March 9 date belongs to the digital launch.',
+  },
+  {
+    question: 'Do I need to buy a copy if I have Xbox Game Pass?',
+    answer: 'Game Pass is a separate acquisition path. Day 1 availability was announced on March 26, 2026 and listed again on the December 10, 2026 end card alongside Xbox Play Anywhere and Xbox Cloud, but no tier, entitlement rules or regional cloud availability have been published. Check the subscription listing before budgeting for a separate copy.',
+  },
+  {
+    question: 'Are the iam8bit Exclusive Editions available on every platform?',
+    answer: 'Coverage of the December 7, 2026 pre-order opening names PS5 and Switch Exclusive editions. Treat the platform printed on the retailer listing as the deciding fact for a specific box, and do not assume one SKU covers every platform.',
+  },
+];
+---
+
+<Layout title={title} description={description} breadcrumbs={breadcrumbs} image={ASSETS.title.src}>
+  <article class="mx-auto max-w-4xl">
+    <p class="section-kicker">Purchase conditions · checked December 14, 2026</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">Grave Seasons Physical Edition Buying Checks</h1>
+    <p class="mt-4 text-lg leading-relaxed text-fog">
+      December 2026 gave Grave Seasons buyers three different ways to think about the same launch, and two different
+      2027 dates. The <strong class="text-bone">digital launch is March 9, 2027</strong>; the iam8bit boxed editions
+      were revealed with a <strong class="text-bone">May 14, 2027 ship date</strong>; and Xbox Game Pass, Play
+      Anywhere and Xbox Cloud were named as a separate entitlement path on an official video end card. This page owns
+      the "which product, which date, which platform" decision. Use the <a href="/release-date/">release-date
+      tracker</a> for the full delay history and <a href="/demo-status/">demo status</a> for the cancelled public demo.
+    </p>
+
+    <figure class="mt-8 overflow-hidden rounded-md border border-white/10">
+      <img src={ASSETS.title.src} alt={ASSETS.title.alt} width={ASSETS.title.width} height={ASSETS.title.height} loading="eager" decoding="async" />
+      <figcaption class="border-t border-white/10 bg-soil px-4 py-3 text-xs text-fog">{ASSETS.title.credit}. Product names and ship dates are read from the current retailer listings, not from artwork.</figcaption>
+    </figure>
+
+    <section class="mt-10">
+      <p class="section-kicker">At a glance</p>
+      <h2 class="mt-2 text-2xl font-black text-bone">Separate the three acquisition paths</h2>
+      <p class="mt-3 leading-relaxed text-fog">
+        A launch date, a ship date and a subscription listing answer different questions. Keeping them in separate
+        columns prevents the most common December misread: treating the May 14 boxed date as a second delay, or
+        treating Game Pass as a boxed-edition feature.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
+        <table class="w-full min-w-[720px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr><th class="px-4 py-3">Path</th><th class="px-4 py-3">Dated fact</th><th class="px-4 py-3">What to check before paying</th></tr>
+          </thead>
+          <tbody class="text-fog">
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3 font-bold text-bone">Digital launch</td><td class="px-4 py-3">March 9, 2027 on PC (Steam), Xbox Series X|S, PS5 and Nintendo Switch; set September 30, 2026 and repeated December 10, 2026</td><td class="px-4 py-3">Digital price has not been published; the Steam page showed no price when checked November 9, 2026</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3 font-bold text-bone">iam8bit boxed editions</td><td class="px-4 py-3">Retail Edition and iam8bit Exclusive Edition revealed December 3, 2026, listed at $34.99, shipping May 14, 2027</td><td class="px-4 py-3">Platform, region, SKU contents, shipping destination and current price on the actual listing</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3 font-bold text-bone">Xbox subscription / cloud</td><td class="px-4 py-3">Day 1 Xbox Game Pass announced March 26, 2026; December 10, 2026 end card also names Xbox Play Anywhere and Xbox Cloud</td><td class="px-4 py-3">Game Pass tier, entitlement rules and regional cloud availability are not published</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="prose-page mt-10">
+      <h2>Why March 9 and May 14 are not in conflict</h2>
+      <p>
+        The September 30, 2026 Steam post "Grave Seasons Launch Date: Final Final V2 For Real" set March 9, 2027
+        because console porting needed more time, and the December 10, 2026 official video end card repeats that
+        date. The physical editions came later: the December 3, 2026 gameplay trailer and reveal, the December 4
+        "Let's Get Physical!" Steam announcement, and coverage of the December 7 pre-order opening for the iam8bit
+        Exclusive editions. A boxed product with its own production and distribution timeline can carry a later
+        ship date without changing the digital launch date. The <a href="/release-date/">dated history</a> shows
+        what an actual delay post looks like; none of the December purchase announcements is one.
+      </p>
+      <p>
+        This distinction has a practical consequence. If your goal is to play on the first day, a boxed pre-order
+        with a May 14 ship date is not that product. If your goal is a physical copy for a shelf, the March 9 date
+        is not your delivery estimate. Write down which of the two you are buying before you look at a retailer
+        page, because a listing that shows both names in one article can make either choice look like the other.
+      </p>
+
+      <h2>Read the platform-exclusive box listings carefully</h2>
+      <p>
+        Coverage of the December 7, 2026 pre-order opening names PS5 and Switch iam8bit Exclusive editions. That is
+        a platform-specific product detail, not a statement that one SKU works on every console, and not a statement
+        that a box exists for PC or Xbox. The four launch platforms named in the March 26, 2026 announcement are PC
+        (Steam), Xbox Series X|S, PlayStation 5 and Nintendo Switch; a physical edition's availability is a
+        separate, retailer-level fact.
+      </p>
+      <ul>
+        <li>Record the exact edition name on the listing (Retail Edition, iam8bit Exclusive Edition, or a named platform variant).</li>
+        <li>Record the platform printed on that specific SKU and compare it with the console you intend to use.</li>
+        <li>Record the region and the shipping destination; a $34.99 listing in one region is not a worldwide price.</li>
+        <li>Record the ship date shown at checkout, and keep it separate from March 9, 2027.</li>
+        <li>Record what the listing says is in the box rather than assuming a disc, a code, or bonus contents.</li>
+      </ul>
+      <p>
+        No digital price has been announced, and the Steam page showed no price when checked on November 9, 2026.
+        The $34.99 figure belongs to the boxed products. Avoid carrying it into a digital-budget note or treating it
+        as a pre-order discount on the March 9 launch.
+      </p>
+
+      <h2>Where Game Pass, Play Anywhere and Cloud fit</h2>
+      <p>
+        Day 1 Xbox Game Pass was announced on March 26, 2026, and the September 30 delay post does not say anything
+        that changes it. The December 10, 2026 official video end card lists Xbox Game Pass, Xbox Play Anywhere and
+        Xbox Cloud alongside Xbox Series X|S and Xbox on PC, and repeats "coming March 9, 2027". An end-card
+        placement is a named availability path, not a tier breakdown: no official post specifies the Game Pass tier,
+        entitlement rules or regional cloud availability. If you are deciding between a subscription and a purchase,
+        check the current subscription listing rather than inferring from a boxed-edition headline.
+      </p>
+      <p>
+        Note also that the Steam store page lists Single-player, Steam Achievements and Family Sharing. Nothing in
+        the December announcements changes the <a href="/multiplayer-co-op-status/">multiplayer and co-op status</a>,
+        so a second copy "for a friend" is not a decision these listings settle.
+      </p>
+
+      <h2>An ordered retailer-listing checklist</h2>
+      <p>
+        When a listing, a news recap and this page seem to disagree, resolve it in this order rather than choosing
+        whichever date is earliest. The order is editorial guidance based on the dated announcements, not a
+        developer-prescribed procedure.
+      </p>
+      <ol>
+        <li>Identify the product: digital game, Retail Edition, iam8bit Exclusive Edition, or subscription entitlement.</li>
+        <li>Identify the platform and region on that exact listing; platform-exclusive boxes are not interchangeable.</li>
+        <li>Check the date attached to that product: March 9, 2027 for the digital launch, May 14, 2027 for the listed boxed ship date.</li>
+        <li>Check the price and what the listing says is included, on the day you order.</li>
+        <li>Check whether a subscription path already covers your platform before paying for a separate copy.</li>
+        <li>Only then decide whether the purchase needs to change; keep the order confirmation with the date and SKU.</li>
+      </ol>
+
+      <h2>Common misreads and how to resolve them</h2>
+      <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
+        <table class="w-full min-w-[640px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr><th class="px-4 py-3">Misread</th><th class="px-4 py-3">What the dated sources say</th><th class="px-4 py-3">Correct check</th></tr>
+          </thead>
+          <tbody class="text-fog">
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">"May 14 means the game was delayed again"</td><td class="px-4 py-3">May 14, 2027 is the boxed ship date; March 9, 2027 is the digital launch set September 30, 2026</td><td class="px-4 py-3">Compare the product name on the listing with the date column above</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">"The physical edition costs the same as the digital game"</td><td class="px-4 py-3">$34.99 is the boxed listing price; no digital price has been published</td><td class="px-4 py-3">Read the current digital store page separately</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">"One Exclusive Edition box works on all four platforms"</td><td class="px-4 py-3">December 7 coverage names PS5 and Switch Exclusive editions</td><td class="px-4 py-3">Use the platform printed on the specific SKU</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">"Game Pass is a boxed-edition bonus"</td><td class="px-4 py-3">Game Pass, Play Anywhere and Cloud are an end-card availability path, not a physical product feature</td><td class="px-4 py-3">Check the subscription listing for tier and region</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">"Pre-ordering a box gives me the cancelled demo"</td><td class="px-4 py-3">The June 15, 2026 Steam demo was cancelled and the December 11, 2026 update index lists no new date</td><td class="px-4 py-3">See demo status before expecting any playable build</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The <a href="/grave-seasons-prelaunch-one-year-planner/">pre-launch one-year planner</a> covers the
+        in-game preparation that begins whenever you actually have the game. This page stops at the purchase
+        boundary: no unannounced digital price, no unannounced Game Pass tier, no invented box contents and no
+        shipping promises beyond what the dated listings publish.
+      </p>
+    </section>
+
+    <FaqBlock items={faqs} />
+    <div class="mt-10">
+      <SourcePanel sources={sources} />
+    </div>
+  </article>
+</Layout>

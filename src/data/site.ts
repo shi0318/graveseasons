@@ -38,6 +38,7 @@ export const FOOTER_NAV = [
 ] as const;
 
 export const LATEST_GUIDES = [
+  { href: '/physical-edition-buying-checks/', title: 'Physical Edition Buying Checks', description: 'Separate the March 9, 2027 digital launch from the May 14, 2027 boxed ship date, the $34.99 listings and the Game Pass path.', priority: 'New' },
   { href: '/grave-seasons-fishing-preview/', title: 'Fishing Preview: Where to Look', description: 'Find the confirmed mine fishing rooms and plan your first cast, return trip, and ingredient check.', priority: 'New' },
   { href: '/grave-seasons-nocturne-faire-preview/', title: 'Nocturne Faire Preview', description: 'Plan your first visit to Ashenridge’s autumn event around the calendar, residents, and investigation.', priority: 'New' },
   { href: '/grave-seasons-farm-animals-preview/', title: 'Farm Animals Preview', description: 'Plan when to add livestock and how to check housing, daily care, and the time left for town.', priority: 'New' },
@@ -157,6 +158,13 @@ export const OFFICIAL_FACTS = [
 ] as const;
 
 export const REQUIRED_GUIDES = [
+  {
+    href: '/physical-edition-buying-checks/',
+    title: 'Physical Edition Buying Checks',
+    description:
+      'Two 2027 dates, $34.99 boxed listings, platform-exclusive editions and the separate Game Pass path, with an ordered retailer-listing checklist.',
+    priority: 'New',
+  },
   {
     href: '/release-date/',
     title: 'Release Date',
