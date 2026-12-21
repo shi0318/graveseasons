@@ -1,0 +1,153 @@
+---
+import FaqBlock from '../components/FaqBlock.astro';
+import SourcePanel from '../components/SourcePanel.astro';
+import Layout from '../layouts/Layout.astro';
+import { ASSETS } from '../data/assets';
+import { SOURCES } from '../data/sources';
+
+const title = 'Grave Seasons Physical Pre-Order Close and Ship Windows: Order Before January 11';
+const description = 'Grave Seasons boxed pre-orders close January 11, 2027: the iam8bit shop lists Q2 2027 shipping while the press release says May 14, 2027. Check worldwide and European routes and the keychain odds conflict before you pay.';
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Guides', url: '/guide/' },
+  { name: 'Pre-order close and ship windows', url: '/physical-preorder-close-and-ship-windows/' },
+];
+const sources = [SOURCES.physicalEdition, SOURCES.officialUpdatesIndex, SOURCES.steamDevlog, SOURCES.steam];
+
+const faqs = [
+  {
+    question: 'When do Grave Seasons physical pre-orders close?',
+    answer: 'The official December 3, 2026 pre-order announcement says orders close January 11, 2027. That is the date on the announcement; check the iam8bit shop listing for the exact closing time in your region.',
+  },
+  {
+    question: 'Why do I see both Q2 2027 and May 14, 2027?',
+    answer: 'They are two dated descriptions of the boxed product. The iam8bit shop lists a Q2 2027 shipping window, while the Blumhouse Games press release dates the Retail Edition and iam8bit Exclusive Edition to May 14, 2027. Both are recorded here; neither is rewritten into the other.',
+  },
+  {
+    question: 'Does iam8bit ship outside the United States?',
+    answer: 'Official replies confirm iam8bit ships globally and direct European buyers to Black Screen Records as another route for physical games and merchandise. Check the regional shop for stock and shipping terms.',
+  },
+  {
+    question: 'What came with the December 2026 pre-order?',
+    answer: 'The December 5 shop check listed Switch and PlayStation 5 iam8bit Exclusive Editions, a Keychain Blind Box and a Chicken Plush Pendant, all as pre-orders with estimated June 2027 shipping. Shop contents and estimates can change; read the live listing.',
+  },
+  {
+    question: 'What are the odds of the secret keychain?',
+    answer: 'Official sources describe the secret pull differently: the Steam announcement says one of five Ashenridge residents plus a secret sixth rare pull, the shop says one of six random keychains with a 1-in-10 secret-rare chance, and the press release describes one of six residents with Chorb as the lucky pull. The conflict is recorded rather than resolved.',
+  },
+];
+---
+
+<Layout title={title} description={description} breadcrumbs={breadcrumbs} image={ASSETS.title.src}>
+  <article class="mx-auto max-w-4xl">
+    <p class="section-kicker">Order window · checked December 20, 2026</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">Grave Seasons Physical Pre-Order Close and Ship Windows</h1>
+    <p class="mt-4 text-lg leading-relaxed text-fog">
+      The <a href="/physical-edition-buying-checks/">physical edition buying guide</a> separates the March 9, 2027
+      digital launch from the May 14, 2027 boxed ship date. This page starts one step later, at the order itself: the
+      pre-order window closes <strong class="text-bone">January 11, 2027</strong>, two official sources describe the
+      shipping window differently, and the bonus keychain odds are stated three different ways. If you are deciding
+      whether and where to place a boxed order, these are the checks that matter before you pay.
+    </p>
+
+    <figure class="mt-8 overflow-hidden rounded-md border border-white/10">
+      <img src={ASSETS.title.src} alt={ASSETS.title.alt} width={ASSETS.title.width} height={ASSETS.title.height} loading="eager" decoding="async" />
+    </figure>
+
+    <section class="prose-page mt-10">
+      <h2 id="window">The order window closes January 11, 2027</h2>
+      <p>
+        Perfect Garbage's official December 3, 2026 Steam announcement says physical-edition pre-orders opened that
+        day in collaboration with iam8bit and close on January 11, 2027. The announcement names the original Nintendo
+        Switch and PlayStation 5 as the platforms, with a cartridge or disc depending on the console. A date on an
+        announcement is not a closing time: check the shop listing for the exact cutoff in your region and do not
+        leave an order to the final hours.
+      </p>
+      <p>
+        A December 5 shop check recorded Switch and PlayStation 5 iam8bit Exclusive Editions, a Keychain Blind Box
+        and a Chicken Plush Pendant, all as pre-orders with an estimated June 2027 shipping note. Those are dated
+        listing observations, not a permanent inventory promise; stock and contents can change.
+      </p>
+
+      <h2 id="ship">Two shipping windows, both recorded</h2>
+      <p>
+        The iam8bit shop lists <strong class="text-bone">Q2 2027</strong> shipping. The Blumhouse Games press release
+        dates the Retail Edition and the iam8bit Exclusive Edition to <strong class="text-bone">May 14, 2027</strong>.
+        May sits inside Q2, so the two can describe the same plan at different levels of precision, but the sources
+        do not say that explicitly. This page records both and does not merge them into a single guaranteed date.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
+        <table class="w-full min-w-[640px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr><th class="px-4 py-3">Record</th><th class="px-4 py-3">What it states</th><th class="px-4 py-3">How to use it</th></tr>
+          </thead>
+          <tbody class="text-fog">
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">iam8bit shop</td><td class="px-4 py-3">Q2 2027 shipping window on the pre-order listing</td><td class="px-4 py-3">Treat as the shop's stated window; recheck the listing before ordering</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">Blumhouse press release</td><td class="px-4 py-3">May 14, 2027 for Retail and iam8bit Exclusive Editions</td><td class="px-4 py-3">Treat as the dated product announcement; not a per-region delivery promise</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">December 5 shop check</td><td class="px-4 py-3">Estimated June 2027 shipping on the Exclusive Edition and extras</td><td class="px-4 py-3">A dated listing observation; may differ from the press release</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        None of these lines is a tracking number or a promise for your address. Shipping estimates are store
+        conditions and can move with region, stock and production. Keep the order confirmation with the SKU and the
+        stated window attached.
+      </p>
+
+      <h2 id="routes">Worldwide and European order routes</h2>
+      <p>
+        Official replies collected on the site's updates page confirm that iam8bit ships globally. European buyers
+        are pointed to Black Screen Records as another shipping option for physical games and merchandise. If you
+        are ordering from Europe, compare the two routes on the day you buy: stock, shipping cost and local duties
+        are store conditions, not facts this page can fix in advance. The <a href="/multiplayer-co-op-status/">co-op
+        status page</a> and the <a href="/demo-status/">demo status page</a> remain the places for playability
+        questions; this page stops at ordering.
+      </p>
+
+      <h2 id="odds">The keychain odds conflict</h2>
+      <p>
+        The blind-box keychain is the one bonus where the official descriptions disagree. The Steam announcement
+        says one of five Ashenridge residents plus a secret sixth rare potential pull. The shop says one of six
+        random character keychains with a 1-in-10 secret-rare chance. The press release describes one of six residents
+        with Chorb as the lucky mascot pull. These are three different descriptions of one product; recording them
+        side by side is more useful than choosing a favourite.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-md border border-white/10">
+        <table class="w-full min-w-[640px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr><th class="px-4 py-3">Official source</th><th class="px-4 py-3">Description of the pull</th></tr>
+          </thead>
+          <tbody class="text-fog">
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">Steam announcement</td><td class="px-4 py-3">One of five Ashenridge residents, plus a secret sixth rare potential pull</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">iam8bit shop</td><td class="px-4 py-3">One of six random character keychains, with a 1-in-10 secret-rare chance</td></tr>
+            <tr class="border-t border-white/10 align-top"><td class="px-4 py-3">Press release</td><td class="px-4 py-3">One of six residents, with Chorb as the lucky mascot pull</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        If the secret pull is the reason you are ordering, read the shop's current odds wording before paying and
+        keep a screenshot of it. Do not treat one of the three descriptions as a guarantee.
+      </p>
+
+      <h2 id="checklist">A before-you-pay checklist</h2>
+      <ol>
+        <li>Confirm the exact SKU, platform and region on the shop listing.</li>
+        <li>Check that pre-orders are still open; the announced close is January 11, 2027.</li>
+        <li>Record the shipping window printed on that listing, and note that other dated sources say Q2 and May 14, 2027.</li>
+        <li>Compare the iam8bit and Black Screen Records routes if you are in Europe.</li>
+        <li>Read the current keychain odds description if the blind box matters to you.</li>
+        <li>Save the order confirmation with its SKU, date and stated window.</li>
+      </ol>
+      <p>
+        This is editorial guidance built from dated official records, not a developer-prescribed procedure. No
+        shipping promise, stock level, duty cost or secret-pull guarantee is made here; store listings on the day you
+        order are the authority.
+      </p>
+    </section>
+
+    <FaqBlock items={faqs} />
+    <div class="mt-10">
+      <SourcePanel sources={sources} />
+    </div>
+  </article>
+</Layout>

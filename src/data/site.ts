@@ -38,6 +38,7 @@ export const FOOTER_NAV = [
 ] as const;
 
 export const LATEST_GUIDES = [
+  { href: '/physical-preorder-close-and-ship-windows/', title: 'Pre-Order Close and Ship Windows', description: 'Orders close January 11, 2027: the Q2 vs May 14 shipping conflict, worldwide and European routes, and the keychain odds discrepancy.', priority: 'New' },
   { href: '/physical-edition-buying-checks/', title: 'Physical Edition Buying Checks', description: 'Separate the March 9, 2027 digital launch from the May 14, 2027 boxed ship date, the $34.99 listings and the Game Pass path.', priority: 'New' },
   { href: '/grave-seasons-fishing-preview/', title: 'Fishing Preview: Where to Look', description: 'Find the confirmed mine fishing rooms and plan your first cast, return trip, and ingredient check.', priority: 'New' },
   { href: '/grave-seasons-nocturne-faire-preview/', title: 'Nocturne Faire Preview', description: 'Plan your first visit to Ashenridge’s autumn event around the calendar, residents, and investigation.', priority: 'New' },
@@ -158,6 +159,13 @@ export const OFFICIAL_FACTS = [
 ] as const;
 
 export const REQUIRED_GUIDES = [
+  {
+    href: '/physical-preorder-close-and-ship-windows/',
+    title: 'Pre-Order Close and Ship Windows',
+    description:
+      'The January 11, 2027 order close, the Q2 versus May 14 shipping conflict, worldwide and European routes, and the keychain odds discrepancy.',
+    priority: 'New',
+  },
   {
     href: '/physical-edition-buying-checks/',
     title: 'Physical Edition Buying Checks',
