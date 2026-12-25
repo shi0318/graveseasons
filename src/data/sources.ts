@@ -1,4 +1,4 @@
-export type SourceStatus = 'official' | 'platform' | 'official-media';
+export type SourceStatus = 'official' | 'platform' | 'official-media' | 'interview';
 
 export interface SourceRef {
   label: string;
@@ -75,6 +75,14 @@ export const SOURCES = {
     status: 'official',
     lastChecked: '2026-11-09',
     note: 'First-party developer blogs and announcements on the Steam news hub for App 3255110, including SGF Trailer & Release Year! (2025-06-09), The Music of Grave Seasons (2025-09-10), Summer 2026! (2026-03-03), the release-date and platform announcement (2026-03-26), Release News + Dev Log Updates (2026-06-05), Day & Night Cycle (2026-06-17), the March 9, 2027 launch-date post (2026-09-30), and Devlog: The Mines! (2026-11-04) - covering release dates, platforms, the demo, the soundtrack, the 24-hour cycle, the map of Ashenridge, character customization, and the mines.',
+  },
+  developerInterview: {
+    label: 'ComicBook.com interview with Emmett Nahil and Son M',
+    url: 'https://comicbook.com/gaming/feature/grave-seasons-developer-interview',
+    publisher: 'Perfect Garbage developers (interview)',
+    status: 'interview',
+    lastChecked: '2026-12-25',
+    note: 'Developer statements on breaking and entering as a core roguish mechanic, the ex-con premise, avoiding a surprise law-enforcement system, multiple monsters, and balancing horror and farming audiences.',
   },
 } satisfies Record<string, SourceRef>;
 

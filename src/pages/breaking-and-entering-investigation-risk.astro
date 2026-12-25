@@ -1,0 +1,141 @@
+---
+import FaqBlock from '../components/FaqBlock.astro';
+import SourcePanel from '../components/SourcePanel.astro';
+import Layout from '../layouts/Layout.astro';
+import { ASSETS } from '../data/assets';
+import { SOURCES } from '../data/sources';
+
+const title = 'Grave Seasons Breaking and Entering: Investigation Risk in Ashenridge';
+const description = 'Breaking into neighbours’ houses is a deliberate investigation tool in Grave Seasons. Check what the developers say about getting caught, arrest risk, evidence and the ex-con premise.';
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Guides', url: '/guide/' },
+  { name: 'Breaking and entering', url: '/breaking-and-entering-investigation-risk/' },
+];
+const sources = [SOURCES.developerInterview, SOURCES.steam, SOURCES.blumhouseMedia];
+
+const faqs = [
+  {
+    question: 'Can I enter residents’ houses to look for evidence in Grave Seasons?',
+    answer: 'Yes. Both the official Steam description and the developers’ December 2026 interview describe breaking and entering as a deliberate part of the investigation, tied to the player character’s ex-con past.',
+  },
+  {
+    question: 'Is there a surprise police system that punishes every break-in?',
+    answer: 'No such system is announced. Creative director Son M told ComicBook.com the team did not want a detective protagonist or "any kind of surprise law enforcement"; narrative director Emmett Nahil discusses being caught and the town’s consequences instead. No exact penalty, fine or arrest timer is published.',
+  },
+  {
+    question: 'Why does the game treat trespassing differently from other farming sims?',
+    answer: 'The protagonist is an escaped prisoner hiding in Ashenridge. The developers frame breaking and entering as a roguish skill the character already has, so the cozy-farm habit of walking into any house is not treated as a free, consequence-free action.',
+  },
+  {
+    question: 'Who is the killer, and can I romance them?',
+    answer: 'A different supernatural killer is selected each playthrough from among the romance candidates, with their own method, target and motive. See the killer decisions and romance guides for the relationship and replay boundaries.',
+  },
+  {
+    question: 'When does Grave Seasons release?',
+    answer: 'March 9, 2027 on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch. All mechanics described here are pre-release design statements, not hands-on test results.',
+  },
+];
+---
+
+<Layout title={title} description={description} breadcrumbs={breadcrumbs} image={ASSETS.townNight.src}>
+  <article class="mx-auto max-w-4xl">
+    <p class="section-kicker">Investigation design · checked December 25, 2026</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight text-bone md:text-5xl">Breaking and Entering in Grave Seasons: What the Risk Actually Is</h1>
+    <p class="mt-4 text-lg leading-relaxed text-fog">
+      Farming games usually let you walk into a neighbour’s house and open every drawer without consequence.
+      <strong class="text-bone">Grave Seasons</strong> makes that habit part of the story. The official Steam description
+      asks, "Hmm, neighbours occasionally dropping by unannounced shouldn’t be a problem, right?" and the developers
+      have explained why breaking and entering is both a tool and a risk. This page owns one question: what happens
+      when you investigate by entering homes, and what the sources do <em>not</em> confirm. It is not a
+      <a href="/occult-items-victim-protection/">protection-item guide</a> or a
+      <a href="/killer-decisions-and-replay/">killer-selection guide</a>; it links to those instead of copying them.
+    </p>
+
+    <figure class="mt-8 overflow-hidden rounded-md border border-white/10">
+      <img src={ASSETS.townNight.src} alt={ASSETS.townNight.alt} width={ASSETS.townNight.width} height={ASSETS.townNight.height} loading="eager" decoding="async" />
+      <figcaption class="border-t border-white/10 px-4 py-2 text-sm text-fog">Ashenridge at night: official Blumhouse media used as context for the investigation setting. Not a trespassing-mechanic screenshot.</figcaption>
+    </figure>
+
+    <section class="prose-page mt-10">
+      <h2 id="premise">Why the ex-con premise changes house entry</h2>
+      <p>
+        You arrive in Ashenridge after escaping prison. Perfect Garbage co-founder and creative director <strong>Son M</strong>
+        told ComicBook.com that the team wanted the core gameplay feature of breaking and entering houses, and wanted
+        the player to feel roguish rather than to play a detective with a surprise law-enforcement system attached.
+        The skill is framed as something the protagonist already has from before the game begins.
+      </p>
+      <p>
+        Narrative director <strong>Emmett Nahil</strong> described the contrast with other farming sims in a December
+        2026 interview: players were surprised at how easily they entered homes to look for clues, and that reaction is
+        intentional. The town does not treat an ex-convict’s trespassing as a harmless errand. That is a design
+        statement (P-class), not a published rulebook: no exact arrest threshold, jail duration, reputation number or
+        fine has been announced.
+      </p>
+
+      <h2 id="what-is-confirmed">What is confirmed and what is still open</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[680px] border-collapse text-sm">
+          <thead class="bg-moss/25 text-left text-bone">
+            <tr>
+              <th class="px-4 py-3 font-bold">Question</th>
+              <th class="px-4 py-3 font-bold">Evidence-backed answer</th>
+              <th class="px-4 py-3 font-bold">Boundary</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-white/10 align-top">
+              <td class="px-4 py-3 font-bold text-bone">Can I break into houses?</td>
+              <td class="px-4 py-3 text-fog">Yes — a designed investigation tool tied to the ex-con protagonist.</td>
+              <td class="px-4 py-3 text-fog">No door-by-door list or lockpick difficulty is published.</td>
+            </tr>
+            <tr class="border-t border-white/10 align-top">
+              <td class="px-4 py-3 font-bold text-bone">What if I am caught?</td>
+              <td class="px-4 py-3 text-fog">Developers discuss consequences and being blamed for crimes; the town does not ignore an ex-convict’s intrusion.</td>
+              <td class="px-4 py-3 text-fog">No penalty table, arrest timer or exact dialogue trigger is published.</td>
+            </tr>
+            <tr class="border-t border-white/10 align-top">
+              <td class="px-4 py-3 font-bold text-bone">Is there a surprise police system?</td>
+              <td class="px-4 py-3 text-fog">Son M explicitly says the team did not want "any kind of surprise law enforcement".</td>
+              <td class="px-4 py-3 text-fog">That is design intent, not a promise that every trespass is consequence-free.</td>
+            </tr>
+            <tr class="border-t border-white/10 align-top">
+              <td class="px-4 py-3 font-bold text-bone">Why investigate at all?</td>
+              <td class="px-4 py-3 text-fog">A different supernatural killer is chosen each run; evidence gathering and occult protection items feed into saving targets within the one-year limit.</td>
+              <td class="px-4 py-3 text-fog">No clue is confirmed to require a specific break-in.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="practical-checklist">How to think about a break-in before you do it</h2>
+      <p>
+        The following is editorial guidance (E) based on the documented ex-con premise and the one-year structure.
+        Grave Seasons launches March 9, 2027, so no hands-on route is claimed here.
+      </p>
+      <ol>
+        <li>Separate two goals before entering a home: routine social visit versus evidence gathering. The story treats them differently because of who your character is.</li>
+        <li>Read the <a href="/occult-items-victim-protection/">occult items and victim protection guide</a> first if your aim is keeping a likely target alive; crafting protection depends on farming and gathering, not only on clues.</li>
+        <li>Check the <a href="/day-and-night/">day and night cycle guide</a> when timing a visit — the town’s schedule matters more here than in a standard farming sim.</li>
+        <li>Use the <a href="/killer-decisions-and-replay/">killer decisions and replay guide</a> to understand why a romance candidate can be a killer in one run and a victim in another before you risk a relationship.</li>
+        <li>Treat any arrest or reputation consequence as variable until hands-on reports confirm the exact trigger; do not plan a one-year schedule around an invented penalty number.</li>
+      </ol>
+
+      <h2 id="boundary">What this page deliberately does not claim</h2>
+      <p>
+        Grave Seasons is unreleased at the time of writing. The ComicBook.com interview and the December 2026 Chinese
+        design-interview report are P-class evidence about intent and theme, while the Steam description is O-class
+        evidence about the premise. No source used here publishes a stealth meter, a list of breakable houses, a
+        guaranteed witness pattern, a specific arrest outcome or a murder-solve formula. The
+        <a href="/physical-edition-buying-checks/">physical edition</a> and
+        <a href="/physical-preorder-close-and-ship-windows/">pre-order close</a> guides own purchase questions;
+        the <a href="/grave-seasons-prelaunch-one-year-planner/">one-year planner</a> owns preparation once the game is in hand.
+      </p>
+    </section>
+
+    <FaqBlock items={faqs} />
+    <div class="mt-10">
+      <SourcePanel sources={sources} />
+    </div>
+  </article>
+</Layout>

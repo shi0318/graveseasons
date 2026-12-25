@@ -38,6 +38,7 @@ export const FOOTER_NAV = [
 ] as const;
 
 export const LATEST_GUIDES = [
+  { href: '/breaking-and-entering-investigation-risk/', title: 'Breaking and Entering Investigation Risk', description: 'Why house entry is a designed risk in Ashenridge, what the developers say about getting caught, and what is not confirmed.', priority: 'New' },
   { href: '/physical-preorder-close-and-ship-windows/', title: 'Pre-Order Close and Ship Windows', description: 'Orders close January 11, 2027: the Q2 vs May 14 shipping conflict, worldwide and European routes, and the keychain odds discrepancy.', priority: 'New' },
   { href: '/physical-edition-buying-checks/', title: 'Physical Edition Buying Checks', description: 'Separate the March 9, 2027 digital launch from the May 14, 2027 boxed ship date, the $34.99 listings and the Game Pass path.', priority: 'New' },
   { href: '/grave-seasons-fishing-preview/', title: 'Fishing Preview: Where to Look', description: 'Find the confirmed mine fishing rooms and plan your first cast, return trip, and ingredient check.', priority: 'New' },
@@ -159,6 +160,13 @@ export const OFFICIAL_FACTS = [
 ] as const;
 
 export const REQUIRED_GUIDES = [
+  {
+    href: '/breaking-and-entering-investigation-risk/',
+    title: 'Breaking and Entering Investigation Risk',
+    description:
+      'The ex-con premise, developer statements on roguish house entry and arrest consequences, and the boundary between design intent and published rules.',
+    priority: 'New',
+  },
   {
     href: '/physical-preorder-close-and-ship-windows/',
     title: 'Pre-Order Close and Ship Windows',
